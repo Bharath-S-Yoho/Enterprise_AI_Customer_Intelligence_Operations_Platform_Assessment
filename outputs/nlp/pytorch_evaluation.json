@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.5,
+  "classification_report": "              precision    recall  f1-score   support\n\n     account       1.00      1.00      1.00         1\n    delivery       0.00      0.00      0.00         1\n     general       0.33      1.00      0.50         1\n     payment       0.00      0.00      0.00         1\n\n    accuracy                           0.50         4\n   macro avg       0.33      0.50      0.38         4\nweighted avg       0.33      0.50      0.38         4\n",
+  "train_rows": 4,
+  "test_rows": 4,
+  "seed": 42
+}

@@ -1,0 +1,23 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local databases
+.env
+*.db
+*.sqlite3
+
+# Local-only runtime logs and oversized transformer weights
+outputs/agent_audit.jsonl
+artifacts/distilbert_ticket_model/model.safetensors
+artifacts/distilbert_ticket_model/pytorch_model.bin
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

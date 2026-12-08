@@ -1,0 +1,5 @@
+Department: Support
+Year: 2024
+Section: Refund Guidance 1
+
+Refund Guidance: A refund request should include the order reference and payment proof. The support team reviews the request before approval. Sample document reference 1.

@@ -1,0 +1,9 @@
+ticket_id,text,category,sentiment
+101,Payment was deducted twice. Please refund the extra amount.,payment,negative
+102,My order has not arrived. Check delivery status.,delivery,negative
+103,Thank you for the quick support.,general,positive
+104,I cannot log in after resetting my password.,account,negative
+105,Please explain the charges on my invoice.,payment,neutral
+106,The parcel arrived safely and on time.,delivery,positive
+107,I forgot my password and need account access.,account,negative
+108,Please explain your service features.,general,neutral

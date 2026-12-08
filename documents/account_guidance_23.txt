@@ -1,0 +1,5 @@
+Department: HR
+Year: 2025
+Section: Account Guidance 23
+
+Account Guidance: Customers who cannot sign in should use the password reset process and contact support if access is not restored. Sample document reference 23.

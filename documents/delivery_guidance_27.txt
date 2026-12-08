@@ -1,0 +1,5 @@
+Department: HR
+Year: 2026
+Section: Delivery Guidance 27
+
+Delivery Guidance: Customers can request a delivery status update by sharing the order reference with support. Sample document reference 27.

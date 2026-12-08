@@ -1,0 +1,5 @@
+Department: Operations
+Year: 2025
+Section: Delivery Guidance 32
+
+Delivery Guidance: Customers can request a delivery status update by sharing the order reference with support. Sample document reference 32.

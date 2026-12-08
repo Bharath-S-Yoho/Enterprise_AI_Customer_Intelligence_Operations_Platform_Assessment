@@ -1,0 +1,218 @@
+{
+  "questions": 15,
+  "hit_at_5": 0.6666666666666666,
+  "note": "Retrieval hit-rate only; not RAGAS faithfulness/answer relevancy/context precision/recall.",
+  "results": [
+    {
+      "type": "simple",
+      "question": "What details are required for a refund?",
+      "expected_sources": [
+        "refund_policy.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "refund_policy.txt",
+        "refund_guidance_01.txt",
+        "refund_guidance_06.txt",
+        "refund_guidance_11.txt",
+        "refund_guidance_41.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "Who reviews a refund request?",
+      "expected_sources": [
+        "refund_policy.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "refund_guidance_06.txt",
+        "refund_policy.txt",
+        "refund_guidance_01.txt",
+        "refund_guidance_11.txt",
+        "refund_guidance_16.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "What should employees do to confirm annual leave entitlement?",
+      "expected_sources": [
+        "leave_policy.txt"
+      ],
+      "hit_at_5": false,
+      "retrieved_sources": [
+        "leave_guidance_05.txt",
+        "leave_guidance_20.txt",
+        "leave_guidance_15.txt",
+        "leave_guidance_35.txt",
+        "leave_guidance_25.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "What details should billing questions include?",
+      "expected_sources": [
+        "billing_guidance_04.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "billing_guidance_04.txt",
+        "billing_guidance_09.txt",
+        "billing_guidance_29.txt",
+        "billing_guidance_24.txt",
+        "billing_guidance_44.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "How can a customer request a delivery status update?",
+      "expected_sources": [
+        "delivery_guidance_02.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "delivery_guidance_02.txt",
+        "delivery_guidance_07.txt",
+        "delivery_guidance_22.txt",
+        "delivery_guidance_27.txt",
+        "delivery_guidance_47.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "What should a customer do if they cannot sign in?",
+      "expected_sources": [
+        "account_guidance_03.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "account_guidance_03.txt",
+        "account_guidance_08.txt",
+        "account_guidance_18.txt",
+        "account_guidance_13.txt",
+        "account_guidance_33.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "Which department handles leave entitlement questions?",
+      "expected_sources": [
+        "leave_policy.txt"
+      ],
+      "hit_at_5": false,
+      "retrieved_sources": [
+        "leave_guidance_05.txt",
+        "leave_guidance_20.txt",
+        "leave_guidance_15.txt",
+        "leave_guidance_35.txt",
+        "leave_guidance_25.txt"
+      ]
+    },
+    {
+      "type": "simple",
+      "question": "What should be supplied for an invoice investigation?",
+      "expected_sources": [
+        "billing_guidance_09.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "billing_guidance_04.txt",
+        "billing_guidance_09.txt",
+        "billing_guidance_29.txt",
+        "billing_guidance_24.txt",
+        "billing_guidance_44.txt"
+      ]
+    },
+    {
+      "type": "multi_chunk",
+      "question": "What is the refund process and what information is needed?",
+      "expected_sources": [
+        "refund_guidance_06.txt",
+        "refund_policy.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "refund_policy.txt",
+        "refund_guidance_01.txt",
+        "refund_guidance_06.txt",
+        "refund_guidance_11.txt",
+        "refund_guidance_41.txt"
+      ]
+    },
+    {
+      "type": "multi_chunk",
+      "question": "How should billing and delivery enquiries be raised?",
+      "expected_sources": [
+        "billing_guidance_04.txt",
+        "delivery_guidance_02.txt"
+      ],
+      "hit_at_5": true,
+      "retrieved_sources": [
+        "billing_guidance_04.txt",
+        "billing_guidance_09.txt",
+        "delivery_guidance_02.txt",
+        "delivery_guidance_07.txt",
+        "delivery_guidance_22.txt"
+      ]
+    },
+    {
+      "type": "multi_chunk",
+      "question": "What should employees and customers do when they need help with access or leave?",
+      "expected_sources": [
+        "account_guidance_03.txt",
+        "leave_policy.txt"
+      ],
+      "hit_at_5": false,
+      "retrieved_sources": [
+        "leave_guidance_05.txt",
+        "leave_guidance_20.txt",
+        "leave_guidance_15.txt",
+        "leave_guidance_35.txt",
+        "leave_guidance_25.txt"
+      ]
+    },
+    {
+      "type": "multi_chunk",
+      "question": "Compare refund evidence and billing investigation details.",
+      "expected_sources": [
+        "billing_guidance_04.txt",
+        "refund_policy.txt"
+      ],
+      "hit_at_5": false,
+      "retrieved_sources": [
+        "billing_guidance_04.txt",
+        "billing_guidance_09.txt",
+        "billing_guidance_29.txt",
+        "billing_guidance_24.txt",
+        "billing_guidance_44.txt"
+      ]
+    },
+    {
+      "type": "unanswerable",
+      "question": "What is the company CEO's home address?",
+      "expected_sources": [],
+      "hit_at_5": true,
+      "retrieved_sources": []
+    },
+    {
+      "type": "unanswerable",
+      "question": "What was the company's audited profit last year?",
+      "expected_sources": [],
+      "hit_at_5": false,
+      "retrieved_sources": [
+        "account_guidance_03.txt",
+        "account_guidance_08.txt",
+        "billing_guidance_09.txt",
+        "account_guidance_13.txt",
+        "billing_guidance_04.txt"
+      ]
+    },
+    {
+      "type": "unanswerable",
+      "question": "Who won the 2030 football world cup?",
+      "expected_sources": [],
+      "hit_at_5": true,
+      "retrieved_sources": []
+    }
+  ]
+}

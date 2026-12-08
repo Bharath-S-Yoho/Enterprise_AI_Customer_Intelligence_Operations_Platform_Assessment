@@ -1,0 +1,5 @@
+Department: HR
+Year: 2025
+Section: Leave Guidance 35
+
+Leave Guidance: Employees should contact HR for the current annual leave entitlement and applicable leave process. Sample document reference 35.

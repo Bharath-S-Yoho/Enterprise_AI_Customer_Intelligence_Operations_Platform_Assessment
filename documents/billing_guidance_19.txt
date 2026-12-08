@@ -1,0 +1,5 @@
+Department: HR
+Year: 2024
+Section: Billing Guidance 19
+
+Billing Guidance: Billing questions should include the invoice number, transaction date and amount for investigation. Sample document reference 19.
